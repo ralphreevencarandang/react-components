@@ -1,5 +1,5 @@
 import React from 'react'
-import ImageCarousel from './components/ImageCarousel'
+import Carousel from './components/Carousel'
 import { Accordion } from './components/Accordion'
 import { GradientBackground } from './components/GradientBg'
 
@@ -9,6 +9,7 @@ import { NavbarSidebar } from './components/NavigationSideBar'
 import { Testimonials } from './components/Testimonials'
 import TimeCountdown from './components/TimeCountdown'
 import Flipbox from './components/Flipbox'
+import ImageCarousel from './components/ImageCarousel'
 
 const App = () => {
   return (
@@ -16,6 +17,7 @@ const App = () => {
      
 
     {/* <Accordion/> */}
+    <Carousel/>
     {/* <GradientBackground/> */}
  
     {/* <Navbar/> */}
@@ -23,7 +25,8 @@ const App = () => {
     {/* <NavbarSidebar/> */}
       {/* <Testimonials/> */}
       {/* <TimeCountdown/> */}
-      <Flipbox/>
+      {/* <Flipbox/> */}
+      <ImageCarousel/>
 
     </div>
   )
